@@ -1,19 +1,13 @@
-<p align="center">
-  <img src="Doc/Brand.svg" alt="HolyCraft — TempleOS font, sword and scales" width="960">
-</p>
-
 # HolyCraft
 
-**A voxel sandbox written in HolyC.** Walk, fly, break blocks and build in TempleOS's sixteen colors.
+Walk through a forest in TempleOS’s sixteen colors. Open **Games**, find **HolyCraft** and choose **Browser**. Move with **WASD**, look with the mouse and press **G** to fly.
 
-**[Play in TempleOS-Web →](https://templeosweb.netlify.app/)** — open **Games → HolyCraft**.
+[![Looking across a pool toward a wooded hillside in the HolyC voxel sandbox](Doc/Demo.webp)](https://templeosweb.netlify.app/)
 
----
+[Play HolyCraft in TempleOS-Web](https://templeosweb.netlify.app/)
 
 <details>
 <summary><b>Play in TempleOS</b></summary>
-
-<br>
 
 Copy `HolyCraft.HC` and `Run.HC` into `C:/Home/HolyCraft/`, then type:
 
@@ -25,12 +19,8 @@ The game starts immediately. `Run.HC` selects the native TempleOS renderer.
 
 </details>
 
----
-
 <details>
 <summary><b>Controls</b></summary>
-
-<br>
 
 | Control | Action |
 |---|---|
@@ -40,17 +30,13 @@ The game starts immediately. `Run.HC` selects the native TempleOS renderer.
 | G | Toggle flight |
 | R / F | Rise / descend while flying |
 | Left / right click | Break / place a block |
-| 1–9, Q / E, arrows | Select a block |
+| 1 to 9, Q / E, arrows | Select a block |
 | Esc | Quit |
 
 </details>
 
----
-
 <details>
 <summary><b>Build and development</b></summary>
-
-<br>
 
 `HolyCraft.HC` is shared by two renderers: native TempleOS drawing routines and a browser raycaster compiled with [HolyC-wasm](https://github.com/ParkerrDev/HolyC-wasm). Browser builds leave `TOS_NATIVE` undefined.
 
@@ -67,13 +53,13 @@ node tools/render/web.mjs check
 
 </details>
 
----
-
 <details>
 <summary><b>Credits</b></summary>
 
-<br>
+TempleOS, HolyC, the sword-and-scales artwork and the 8×8 system font were created by **Terry A. Davis**. TempleOS is public domain. The project banner uses its font and artwork.
 
-TempleOS, HolyC, the sword-and-scales artwork and the 8×8 system font were created by **Terry A. Davis**. TempleOS is public domain. The banner uses its font and artwork.
+<p align="center">
+  <img src="Doc/Brand.svg" alt="HolyCraft. TempleOS font, sword and scales" width="960">
+</p>
 
 </details>
