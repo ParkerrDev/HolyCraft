@@ -1,10 +1,14 @@
 # HolyCraft
 
-Walk through a forest in TempleOS’s sixteen colors. Open **Games**, find **HolyCraft** and choose **Browser**. Move with **WASD**, look with the mouse and press **G** to fly.
+Explore and build a world in 16 colors, written in HolyC.
 
-[![Looking across a pool toward a wooded hillside in the HolyC voxel sandbox](Doc/Demo.webp)](https://templeosweb.netlify.app/)
+[Play in TempleOS-Web](https://templeosweb.netlify.app/)
 
-[Play HolyCraft in TempleOS-Web](https://templeosweb.netlify.app/)
+<p align="center">
+  <a href="https://templeosweb.netlify.app/">
+    <img src="https://api.microlink.io?url=https://templeosweb.netlify.app/&amp;screenshot=true&amp;fullpage=true&amp;crop=center&amp;embed=screenshot.url" alt="TempleOS desktop" width="100%">
+  </a>
+</p>
 
 <details>
 <summary><b>Play in TempleOS</b></summary>
